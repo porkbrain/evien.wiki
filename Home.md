@@ -1,2 +1,2 @@
 # Evien wiki
-## [Logger](#)
+## [Logger](https://github.com/bausano/evien/wiki/Logger)
