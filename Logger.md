@@ -1,4 +1,4 @@
-# Logger
+## Filesystem
 `module_dir = ./modules/logger`
 
 `config_dir = ./config/modules/logger.js`
