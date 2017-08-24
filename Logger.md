@@ -15,9 +15,20 @@ Allowed values sorted by highest level: `error`, `success`, `note`. Log renders 
 ## Usage
     Logger.error()
     // 23 Aug 2017 19:08:24 Error
-    
+
     Logger.note('I am a note.')
     // 23 Aug 2017 19:08:24 Note
     // I am a note
+
+    Logger.success({
+       object: 'Object',
+       number: 123
+    })
+    // 23 Aug 2017 19:08:24 Success
+    //   object
+    //     'Object'
+    //   number
+    //     123
 ## Changes
+> 1.0.0 Array and object printing added
 > 1.0.0 Logger introduced
