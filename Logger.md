@@ -1,3 +1,5 @@
+**Logger is going to be removed soon.**
+
 ## Filesystem
 `module_dir = ./modules/logger`
 
